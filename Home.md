@@ -47,7 +47,10 @@ n（不安装）
 
 n（不部署）
 
-对照 fly-template.toml 文件修改新生成的文件 fly.toml 部分参数，APP名称不要改动。
+打开新生成的 fly.toml 文件，打开 fly-template.toml 文件，
+将 fly.toml 内容 “app = "你的App名称" 以下行的所有内容替换成 fly-template.toml 文件的内容。
+（app = "你的App名称，这行不替换）
+
 
 配置 Tailscale 密钥到Fly（第7步的Key）：
 fly secrets set TAILSCALE_AUTH_KEY=你密钥
