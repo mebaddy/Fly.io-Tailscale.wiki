@@ -1,3 +1,6 @@
+项目地址：
+我的github组织：https://github.com/v1-free/Fly.io-Tailscale/wiki
+我的github库：https://github.com/mebaddy/Fly.io-Tailscale/wiki
 
 1.下载github仓库文件压缩包
 
@@ -42,13 +45,18 @@ n（不安装）
 
 n（不部署）
 
+对照 fly-template.toml 文件修改新生成的文件 fly.toml 部分参数，APP名称不要改动。
+
 配置 Tailscale 密钥到Fly（第7步的Key）：
 fly secrets set TAILSCALE_AUTH_KEY=你密钥
+
+fly secrets set TAILSCALE_AUTH_KEY=tskey-kYaLmz1CNTRL-pm42FrDwn89XFKikymxg3
 
 flyctl deploy（开始部署）
 
 等待部署完毕。
 
 11.进入网页端tailscale机器页面，打开这个设备的“编辑路线设置”“用作出口节点”
+再“禁用密钥过期”
 
-12.在手机或者电脑端选择这个设备作为节点
+12.在手机或者电脑 tailscale 端选择这个设备作为节点
