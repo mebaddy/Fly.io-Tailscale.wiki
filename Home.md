@@ -50,8 +50,6 @@ n（不部署）
 配置 Tailscale 密钥到Fly（第7步的Key）：
 fly secrets set TAILSCALE_AUTH_KEY=你密钥
 
-fly secrets set TAILSCALE_AUTH_KEY=tskey-kCxHRj3CNTRL-obczXNooro8GxqofY7ALF
-
 flyctl deploy（开始部署）
 
 等待部署完毕。
