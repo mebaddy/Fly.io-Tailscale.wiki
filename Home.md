@@ -17,8 +17,8 @@
 （例如 cloudflare: 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001）
 
 7.创建tailscale auth key
-在 tailscale 中创建可重用的身份验证密钥：https ://login.tailscale.com/admin/settings/authkeys
-
+在 tailscale 中创建可重用的身份验证密钥：[https ://login.tailscale.com/admin/settings/authkeys
+](https://login.tailscale.com/admin/settings/authkeys)
 8.安装 cli
 在管理员模式下运行：
 iwr https://fly.io/install.ps1 -useb | iex
