@@ -1,20 +1,14 @@
 项目地址：
 
-我的github组织：https://github.com/v1-free/Fly.io-Tailscale/wiki
-
 我的github库：https://github.com/mebaddy/Fly.io-Tailscale/wiki
 
 1.下载github仓库文件压缩包
 
 2.创建github账号：[https ://github.com/signup](https://github.com/signup)
 
-3.再创建GitHub organization（组织）：[https ://github.com/organizations/plan](https://github.com/organizations/plan)
+4.使用 github 账号登录fly.io
 
-4.使用 github organization（组织） 账号登录fly.io
-在 fly 中创建一个具有相同名称的组织（从技术上讲，不需要将其命名相同）。 
-去https://fly.io/organizations/banana-bender-net输入你的信用卡。仅当您使用超过免费资源时才会收费。
-
-5.在电脑或者手机上安装 tailscale，使用GitHub organization（组织）登录
+5.在电脑或者手机上安装 tailscale，使用 Microsoft 账号登录
 
 6.在网页端tailscale中设置DNS
 为了将 tailscale 用于出口流量，您需要配置公共 DNS。
@@ -33,7 +27,7 @@ iwr https://fly.io/install.ps1 -useb | iex
 
 10.输入命令：
 
-flyctl auth signup（在弹出的网页中使用github组织登录）
+flyctl auth login
 
 flyctl launch（创建新的Fly App，不可以与现有的APP重名）
 
@@ -41,7 +35,7 @@ flyctl launch（创建新的Fly App，不可以与现有的APP重名）
 
 键盘上下箭头选择你创建的组织
 
-选择服务器地区：北美欧洲100G，其他地区30G。
+选择服务器地区：北美欧洲100G，印度30G，其他地区30G
 
 n（不安装）
 
@@ -55,6 +49,7 @@ n（不部署）
 配置 Tailscale 密钥到Fly（第7步的Key）：
 fly secrets set TAILSCALE_AUTH_KEY=你密钥
 
+fly secrets set TAILSCALE_AUTH_KEY=tskey-kCxHRj3CNTRL-obczXNooro8GxqofY7ALF
 
 flyctl deploy（开始部署）
 
